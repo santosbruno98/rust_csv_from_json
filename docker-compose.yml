@@ -1,0 +1,12 @@
+services:
+  rust-app:
+    build: .
+    container_name: rust-app
+    volumes:
+      - .:/app
+      - C:/Users/santo/Downloads/2025-04-27_18-31-54/hdf5/2025-04-27_18-31-54.hdf5:/data/input/hdf5/2025-04-27_18-31-54.hdf5
+      - ./output:/data/output
+    working_dir: /app
+    command: cargo run --release
+    environment:
+      - RUST_BACKTRACE=1

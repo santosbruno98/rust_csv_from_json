@@ -1,0 +1,10 @@
+[package]
+name = "csv_hdf5"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hdf5 = "0.8"
+csv = "1.3"
+ndarray = "0.15"
+serde = { version = "1.0", features = ["derive"] }
